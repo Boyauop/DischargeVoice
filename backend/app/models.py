@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from datetime import date
+from datetime import date as DateValue
 from typing import List, Optional
 
 from pydantic import BaseModel, Field
@@ -20,7 +20,7 @@ class Medication(BaseModel):
 class FollowUpAppointment(BaseModel):
     provider: str
     facility: Optional[str] = None
-    date: Optional[date] = None
+    date: Optional[DateValue] = None
     time: Optional[str] = None
     purpose: Optional[str] = None
 
@@ -39,7 +39,7 @@ class HomeCareInstruction(BaseModel):
 class DischargePlan(BaseModel):
     patient_id: str
     patient_name: str
-    discharge_date: Optional[date] = None
+    discharge_date: Optional[DateValue] = None
     facility: Optional[str] = None
     responsible_professional: Optional[str] = None
     clinical_condition: Optional[str] = None

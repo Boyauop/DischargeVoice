@@ -1,0 +1,192 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, Segoe UI, sans-serif;
+  color: #0f172a;
+  background: #e2e8f0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.app-shell {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.topbar {
+  background: #0f766e;
+  color: #fff;
+  border-radius: 0.75rem;
+  padding: 1rem;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.topbar p {
+  margin: 0.4rem 0 0;
+}
+
+.card {
+  background: #fff;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+}
+
+.auth-form,
+.composer {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.auth-form label {
+  display: grid;
+  gap: 0.4rem;
+  font-weight: 600;
+}
+
+input,
+textarea,
+button {
+  font: inherit;
+}
+
+input,
+textarea {
+  border: 1px solid #cbd5e1;
+  border-radius: 0.5rem;
+  padding: 0.65rem;
+}
+
+button {
+  border: none;
+  border-radius: 0.5rem;
+  background: #0f766e;
+  color: #fff;
+  padding: 0.65rem 0.9rem;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+button.secondary {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+}
+
+.plan-layout {
+  display: grid;
+  gap: 1rem;
+}
+
+.plan-layout h3 {
+  margin: 0 0 0.4rem;
+}
+
+.plan-layout p {
+  margin: 0.35rem 0;
+}
+
+.chat-card {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.chat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.chat-log {
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+  padding: 0.8rem;
+  min-height: 340px;
+  max-height: 520px;
+  overflow: auto;
+  display: grid;
+  gap: 0.7rem;
+  background: #f8fafc;
+}
+
+.message {
+  padding: 0.7rem;
+  border-radius: 0.7rem;
+}
+
+.message.user {
+  background: #cffafe;
+}
+
+.message.assistant {
+  background: #f1f5f9;
+}
+
+.message .role {
+  margin: 0 0 0.4rem;
+  font-weight: 700;
+}
+
+.message .time {
+  margin: 0.45rem 0 0;
+  color: #475569;
+  font-size: 0.8rem;
+}
+
+.empty-state {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.muted {
+  color: #475569;
+}
+
+.error {
+  color: #b91c1c;
+}
+
+.warning {
+  color: #92400e;
+  background: #fef3c7;
+  padding: 0.65rem;
+  border-radius: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .app-shell {
+    padding: 0.75rem;
+  }
+
+  .chat-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
